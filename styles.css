@@ -1,19 +1,19 @@
 /* ============================================================
-   Azman Journal of Management and Social Sciences (AJMSS)
-   Shared stylesheet — Azman red & navy institutional theme
+   Azman University International Journal of Management and Social Sciences
+   Shared stylesheet — Azman red & green institutional theme
    Edit colours and fonts here once; all pages update.
    ============================================================ */
 
 :root{
-  --paper:#FFFFFF;        /* white page background (matches library) */
-  --paper-2:#F4F5FA;      /* light grey panel                        */
-  --ink:#1B1D2A;          /* main text                               */
-  --ink-soft:#565A6E;     /* secondary text                          */
-  --navy:#1B2249;         /* headings / brand                        */
-  --navy-deep:#141A3A;    /* footer / masthead band                  */
-  --red:#D62F2A;          /* primary accent / CTA fills              */
-  --red-deep:#B0211D;     /* text-safe red, hovers                   */
-  --line:#E4E6EF;         /* hairlines                               */
+  --paper:#FFFFFF;        /* white page background                   */
+  --paper-2:#F2F7F2;      /* light green-tinted panel                */
+  --ink:#1A1C1A;          /* main text                               */
+  --ink-soft:#4E5A4E;     /* secondary text                          */
+  --navy:#246A24;         /* Azman green — headings / brand          */
+  --navy-deep:#1A4E1A;    /* deep green — footer / masthead band     */
+  --red:#C82020;          /* Azman red — accent / CTA fills          */
+  --red-deep:#A01818;     /* text-safe red, hovers                   */
+  --line:#D8E8D8;         /* green-tinted hairlines                  */
   --maxw:1080px;
 }
 
